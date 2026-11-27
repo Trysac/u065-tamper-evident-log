@@ -1,7 +1,6 @@
 # tamper-evident-log
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-tamper-evident-log)](https://pypi.org/project/trysac-tamper-evident-log/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-tamper-evident-log)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u065-tamper-evident-log/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u065-tamper-evident-log/actions/workflows/ci.yml)
 
 Append-only audit log chained by SHA-256 or HMAC-SHA256 over a restricted canonical JSON, with ordered integrity checks and checkpoint anchoring.
@@ -12,10 +11,12 @@ Audit trails stored as plain rows or log lines can be edited or truncated withou
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-tamper-evident-log
+pip install "git+https://github.com/Trysac/u065-tamper-evident-log"
 # or
-uv add trysac-tamper-evident-log
+uv add "git+https://github.com/Trysac/u065-tamper-evident-log"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
